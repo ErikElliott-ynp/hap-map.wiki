@@ -6,6 +6,8 @@ Welcome to the hap-map wiki!
       different comparisons
   - Different option buttons which a user can toggle between
   - Hosting on Heroku
+ **Bonus**
+ - The map projection is draggable.
 
 ## Technologies, Libraries, APIs
  - D3 Library
