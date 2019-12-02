@@ -5,7 +5,7 @@ Welcome to the hap-map wiki!
   - Illustrative bar graphs on top of map to show different relative amounts of happiness for the region with the 
       different comparisons
   - Different option buttons which a user can toggle between
-  - Hosting on Heroku
+  - Hosting on Github
  #### **Bonus**
   - The map projection is draggable.
 
